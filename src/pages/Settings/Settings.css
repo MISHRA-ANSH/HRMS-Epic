@@ -1,0 +1,85 @@
+.settings-page {
+  padding: 24px;
+  background: #f6f7f9;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+
+.settings-header {
+  margin-bottom: 24px;
+}
+
+.settings-header h2 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.sub-text {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.card h4 {
+  margin-bottom: 4px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 16px 0;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.permission-row {
+   display: block;
+   justify-content: space-between;
+   align-items: center;
+   padding: 12px 10px;
+   border-bottom: 1px solid #e5e7eb;  
+}
+
+.permission-row:last-child {
+  border-bottom: none;
+}
+
+

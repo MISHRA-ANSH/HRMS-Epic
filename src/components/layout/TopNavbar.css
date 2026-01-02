@@ -1,0 +1,494 @@
+/* .topbar {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.left input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+}
+
+.badge {
+  background: red;
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  position: absolute;
+  margin-left: -10px;
+}
+
+.profile {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 8px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+ */
+
+/* NAVBAR */
+/* .topbar {
+  height: 64px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: relative;
+  z-index: 20;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.left input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+
+.avatar-wrapper {
+  position: relative;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #dbeafe;
+  color: #1e40af;
+  border-radius: 50%;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+
+.profile-dropdown {
+  position: absolute;
+  top: calc(100% + 12px); 
+  right: 0;
+  width: 260px;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  overflow: hidden; 
+}
+
+
+.profile-info {
+  padding: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.profile-info strong {
+  display: block;
+  font-size: 18px;
+}
+
+.profile-info p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 6px 0 10px;
+}
+
+.role-badge {
+  display: inline-block;
+  background: #f3f4f6;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #f9fafb;
+}
+
+
+.dropdown-item + .dropdown-item {
+  border-top: 1px solid #f1f5f9;
+}
+
+
+.logout {
+  color: #dc2626;
+  height: 20px;
+}
+
+ */
+
+
+
+
+
+
+
+/* ============================= */
+/* NOTIFICATION DROPDOWN ONLY */
+/* ============================= */
+
+/* .notification-wrapper {
+  position: relative;
+}
+
+
+.notify-badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  background: #ef4444;
+  color: #ffffff;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+
+.notification-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 340px;
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  overflow: hidden;
+}
+
+
+.notify-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  font-weight: 600;
+}
+
+.notify-header button {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+
+.notify-item {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  position: relative;
+}
+
+.notify-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #111827;
+}
+
+.notify-item span {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+
+.notify-item.unread {
+  background: #f8fafc;
+}
+
+.notify-item.unread::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #2563eb;
+  border-radius: 50%;
+  position: absolute;
+  right: 16px;
+  top: 22px;
+}
+
+
+.notify-footer {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+.notify-footer:hover {
+  background: #f9fafb;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 1. Theme Variables - Inhe badalne se poori UI badal jayegi */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  --accent-color: #2563eb; /* Blue color */
+  --danger-color: #dc2626;
+  --shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  --radius-lg: 16px;
+  --radius-md: 8px;
+  --transition: all 0.3s ease;
+}
+
+/* 2. Dark Theme Overrides (Jab body par .dark-theme class ho) */
+.dark-theme {
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2d2d2d;
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --border-color: #404040;
+  --shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* 3. Global Reset for Body */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  transition: var(--transition);
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 4. Topbar Layout */
+.topbar {
+  height: 64px;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: var(--transition);
+}
+
+/* LEFT SECTION */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.left input {
+  width: 320px;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-main);
+  outline: none;
+  transition: var(--transition);
+}
+
+.left input:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* RIGHT SECTION */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.2s;
+  position: relative;
+}
+
+.icon:hover {
+  background: var(--bg-secondary);
+}
+
+/* DROPDOWN COMMON STYLES (Dono Dropdowns ke liye) */
+.profile-dropdown, 
+.notification-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow);
+  z-index: 9999;
+  overflow: hidden;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* PROFILE DROPDOWN */
+.profile-dropdown { width: 260px; }
+
+.profile-info {
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.profile-info strong { font-size: 16px; color: var(--text-main); }
+.profile-info p { font-size: 13px; color: var(--text-muted); margin: 4px 0 12px; }
+
+.role-badge {
+  background: var(--accent-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* NOTIFICATION DROPDOWN */
+.notification-dropdown { width: 340px; }
+
+.notify-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.notify-item {
+  padding: 16px;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s;
+}
+
+.notify-item:hover { background: var(--bg-secondary); }
+.notify-item.unread { background: rgba(37, 99, 235, 0.05); }
+
+/* MENU ITEMS */
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  color: var(--text-main);
+  transition: background 0.2s;
+}
+
+.dropdown-item:hover { background: var(--bg-secondary); }
+.dropdown-item.logout { color: var(--danger-color); font-weight: 500; }
+
+/* AVATAR */
+.avatar {
+  width: 38px;
+  height: 38px;
+  background: var(--accent-color);
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.notify-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: var(--danger-color);
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 10px;
+  border: 2px solid var(--bg-primary);
+}
